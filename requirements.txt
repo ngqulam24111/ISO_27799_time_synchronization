@@ -1,0 +1,2 @@
+# Dự án sử dụng thư viện chuẩn của Python (http.server) để tránh các lỗi biên dịch thư viện ngoài trên môi trường máy chủ.
+# Không cần cài đặt thêm thư viện qua pip.
